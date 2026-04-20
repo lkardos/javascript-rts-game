@@ -1,6 +1,6 @@
 # Realtime Strategy Game in JavaScript
 
-![demo](video/demo.mp4)
+https://github.com/user-attachments/assets/0c207fd9-01e5-4f3c-96c9-3d0ec8e8dc49
 
 Hobby project of a browser-based RTS game built with vanilla JavaScript and the HTML5 Canvas API. Units (knights) navigate around obstacles using pathfinding and render on an isometric canvas. The project is still in progress.
 
